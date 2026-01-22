@@ -1,0 +1,205 @@
+/**
+ * Login Page Styles - أنماط صفحة تسجيل الدخول
+ */
+
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  position: relative;
+}
+
+/* === Login Container === */
+.login-container {
+  width: 100%;
+  max-width: 450px;
+  position: relative;
+  z-index: 10;
+}
+
+.login-box {
+  background: var(--bg-primary);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Login Header === */
+.login-header {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: var(--text-light);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.login-header .logo {
+  font-size: 64px;
+  margin-bottom: 16px;
+  animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.login-header h1 {
+  font-size: var(--font-xl);
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.login-header p {
+  font-size: var(--font-sm);
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* === Login Form === */
+.login-form {
+  padding: 40px 32px;
+}
+
+.login-form .form-group {
+  margin-bottom: 24px;
+}
+
+.login-form label {
+  font-size: var(--font-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.login-form input {
+  padding: 14px 16px;
+  font-size: var(--font-md);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius);
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+}
+
+.btn-login {
+  width: 100%;
+  padding: 16px;
+  font-size: var(--font-md);
+  font-weight: 600;
+  margin-top: 8px;
+  position: relative;
+}
+
+.btn-login:disabled {
+  background-color: var(--text-secondary);
+}
+
+/* === Login Footer === */
+.login-footer {
+  background-color: var(--bg-secondary);
+  padding: 24px;
+  text-align: center;
+  border-top: 1px solid var(--border-color);
+}
+
+.login-footer .hint {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.login-footer .version {
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* === Info Box === */
+.info-box {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow-lg);
+  max-width: 400px;
+  z-index: 5;
+  backdrop-filter: blur(10px);
+}
+
+.info-box h3 {
+  font-size: var(--font-md);
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.default-accounts {
+  display: grid;
+  gap: 12px;
+}
+
+.default-accounts .account {
+  padding: 12px;
+  background-color: var(--bg-secondary);
+  border-radius: var(--border-radius);
+  font-size: var(--font-sm);
+  line-height: 1.6;
+}
+
+.default-accounts code {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .login-container {
+    max-width: 100%;
+  }
+
+  .login-form {
+    padding: 32px 24px;
+  }
+
+  .info-box {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    margin-top: 20px;
+    max-width: 100%;
+  }
+}
+
+/* === Error Message Animation === */
+.error-message {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول - Shawarma Basel POS</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+
+  <!-- شعار المطعم -->
+  <div class="login-container">
+    <div class="login-box">
+
+      <!-- Header -->
+      <div class="login-header">
+        <div class="logo">🥙</div>
+        <h1>Shawarma Basel POS</h1>
+        <p>نظام إدارة مطعم شاورما</p>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="login-form">
+
+        <!-- Username -->
+        <div class="form-group">
+          <label for="username">اسم المستخدم</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            autocomplete="username"
+            required
+            autofocus
+            placeholder="أدخل اسم المستخدم"
+          />
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            autocomplete="current-password"
+            required
+            placeholder="أدخل كلمة المرور"
+          />
+        </div>
+
+        <!-- Error Message -->
+        <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+        <!-- Login Button -->
+        <button type="submit" class="btn btn-primary btn-login">
+          تسجيل الدخول
+        </button>
+
+      </form>
+
+      <!-- Footer Info -->
+      <div class="login-footer">
+        <p class="hint">💡 للمساعدة، اتصل بالمسؤول</p>
+        <p class="version">Version 1.0.0 - Offline-First</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Info Section -->
+  <div class="info-box">
+    <h3>حسابات افتراضية للتجربة:</h3>
+    <div class="default-accounts">
+      <div class="account">
+        <strong>المسؤول (Admin):</strong><br>
+        المستخدم: <code>admin</code><br>
+        كلمة المرور: <code>admin123</code>
+      </div>
+      <div class="account">
+        <strong>الكاشير (Cashier):</strong><br>
+        المستخدم: <code>cashier</code><br>
+        كلمة المرور: <code>cashier123</code>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
