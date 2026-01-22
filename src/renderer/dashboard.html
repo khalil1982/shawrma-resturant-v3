@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصفحة الرئيسية - Shawarma Basel POS</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dashboard-page">
+
+  <!-- Top Navigation Bar -->
+  <header class="top-navbar">
+    <div class="navbar-container">
+
+      <!-- Logo & Title -->
+      <div class="navbar-brand">
+        <span class="logo-icon">🥙</span>
+        <div class="brand-info">
+          <h1 class="brand-title">Shawarma Basel POS</h1>
+          <p class="brand-subtitle">نظام إدارة المطعم</p>
+        </div>
+      </div>
+
+      <!-- User Info & Logout -->
+      <div class="navbar-actions">
+        <div class="user-info">
+          <div class="user-avatar">
+            <span id="userRoleIcon">👤</span>
+          </div>
+          <div class="user-details">
+            <p class="user-name" id="userName">المستخدم</p>
+            <p class="user-role" id="userRole">الدور</p>
+          </div>
+        </div>
+
+        <button id="logoutBtn" class="btn btn-danger btn-logout">
+          <span class="logout-icon">🚪</span>
+          <span>تسجيل الخروج</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="dashboard-content">
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+      <div class="welcome-card card">
+        <h2>مرحباً بك في نظام Shawarma Basel POS</h2>
+        <p class="welcome-message">
+          هذا هو النظام الأساسي لإدارة مطعم الشاورما. تم بناء <strong>Phase 2 - التأسيس التقني</strong> بنجاح.
+        </p>
+        <div class="system-status">
+          <span class="status-badge status-online">✅ النظام متصل</span>
+          <span class="status-badge status-offline-ready">💾 وضع Offline-First</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats-section">
+      <div class="stats-grid">
+
+        <div class="stat-card card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-info">
+            <p class="stat-label">قاعدة البيانات</p>
+            <p class="stat-value">12 جدول</p>
+          </div>
+        </div>
+
+        <div class="stat-card card">
+          <div class="stat-icon">🔐</div>
+          <div class="stat-info">
+            <p class="stat-label">نظام الأمان</p>
+            <p class="stat-value">bcrypt + Brute Force</p>
+          </div>
+        </div>
+
+        <div class="stat-card card">
+          <div class="stat-icon">🌐</div>
+          <div class="stat-info">
+            <p class="stat-label">دعم اللغة</p>
+            <p class="stat-value">RTL - العربية</p>
+          </div>
+        </div>
+
+        <div class="stat-card card">
+          <div class="stat-icon">🖥️</div>
+          <div class="stat-info">
+            <p class="stat-label">وضع العرض</p>
+            <p class="stat-value">Fullscreen</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Features Implemented -->
+    <section class="features-section">
+      <h2>الميزات المكتملة - Phase 2</h2>
+
+      <div class="features-grid">
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>Electron App</h3>
+          <p>تطبيق سطح مكتب كامل مع وضع ملء الشاشة</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>SQLite Database</h3>
+          <p>قاعدة بيانات محلية مع 12 جدول</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>نظام المصادقة</h3>
+          <p>تسجيل دخول/خروج مع bcrypt</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>حماية Brute Force</h3>
+          <p>قفل الحساب بعد 3 محاولات فاشلة</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>نظام الصلاحيات</h3>
+          <p>Admin / Cashier</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>Audit Log</h3>
+          <p>تسجيل جميع العمليات</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>Sessions Management</h3>
+          <p>إدارة الجلسات النشطة</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3>RTL Support</h3>
+          <p>دعم كامل للعربية</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Next Phase Info -->
+    <section class="next-phase-section">
+      <div class="next-phase-card card">
+        <h2>📋 المرحلة القادمة: Phase 3 - التشغيل الأساسي</h2>
+        <ul class="next-phase-list">
+          <li>✨ إدارة الورديات (صباحية/مسائية)</li>
+          <li>✨ إدارة الطاولات</li>
+          <li>✨ نظام المبيعات (طاولة/سريع/خارجي)</li>
+          <li>✨ إدارة المنتجات والتصنيفات</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="dashboard-footer">
+    <p>© 2024 Shawarma Basel POS - Version 1.0.0 | Offline-First System</p>
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
